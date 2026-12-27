@@ -3,7 +3,7 @@
 **An interactive macroeconomic monitoring and exploratory research dashboard for Pakistan and selected international economies.**
 
 **Project owner:** Syed Muhammad Quanain | Economics graduate  
-**Release snapshot:** December 2026 | Version 3 | Local development completed; public deployment pending
+**Release snapshot:** December 2026 | Version 3 | Cloud deployment and quality assurance completed; public release pending
 
 ## Project overview
 
@@ -196,3 +196,27 @@ Potential future enhancements include scheduled data updates with retrieval time
 ## Acknowledgments
 
 World Bank, International Labour Organization and State Bank of Pakistan for their data and published documentation. The project's independent interpretations and calculations do not imply endorsement by these institutions.
+
+
+## Deployment and Quality Assurance
+
+The Global Economic Monitor Version 3 was successfully
+deployed to Streamlit Community Cloud in December 2026.
+
+**Application URL:** https://global-economic-monitor.streamlit.app/
+
+**Access status:** Private deployment; public release pending.
+
+### Quality assurance results
+
+- Automated data quality audit: 0 failed checks and 0 checks requiring review.
+- Desktop functionality: All six dashboard sections tested successfully.
+- Interactive filters, charts and CSV downloads: Successfully tested.
+- Mobile responsiveness: Tested using Chrome mobile device simulation.
+- Source attribution and research limitations: Reviewed.
+
+All seven planned manual quality assurance stages were completed.
+These results do not constitute independent certification of source
+data accuracy.
+
+Public data-sharing permissions remain under review.
