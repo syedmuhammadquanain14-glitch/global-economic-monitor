@@ -1,0 +1,32 @@
+# Global Economic Monitor — professional navy and teal theme
+# Place in the project's .streamlit/config.toml.
+# The dashboard's original Python, data and analysis files are unchanged.
+
+[theme]
+base = "light"
+primaryColor = "#087F78"
+backgroundColor = "#F4F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#182D43"
+font = "sans serif"
+
+# Soft outlines and high-contrast data tables.
+borderColor = "#CCD9E5"
+dataframeBorderColor = "#D9E3EC"
+dataframeHeaderBackgroundColor = "#E7EFF6"
+dataframeHeaderTextColor = "#182D43"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "medium"
+buttonRadius = "medium"
+
+# The default palette for charts that do not already specify colours.
+chartCategoricalColors = ["#087F78", "#326DB3", "#B54845", "#8A6DAB", "#C17C26", "#487A67", "#487C9C", "#90605C", "#596B86", "#7E8C9E"]
+
+# Contrasting dark navigation with a bright, readable active accent.
+[theme.sidebar]
+backgroundColor = "#142D4E"
+secondaryBackgroundColor = "#233F60"
+textColor = "#F4F8FC"
+primaryColor = "#5AD7C8"
+borderColor = "#425D79"

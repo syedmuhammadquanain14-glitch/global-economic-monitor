@@ -1,0 +1,38 @@
+# Local Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Private credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+~$*
+*.tmp
+*.bak
+.streamlit/config_backup.toml
+
+# Keep original source documents locally unless cleared for redistribution.
+# The prepared dashboard CSVs must remain available for the runtime.
+data/raw/**/*.xlsx
+data/raw/**/*.xls
+data/raw/**/*.xlsm
+data/raw/**/*.pdf
+
+# Local audit report may include machine paths on errors; share only reviewed output.
+data/analysis/quality_audit.txt

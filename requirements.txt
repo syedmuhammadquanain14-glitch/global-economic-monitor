@@ -1,0 +1,7 @@
+# Versions recorded in the successful local project quality audit.
+streamlit==1.69.0
+pandas==3.1.2
+plotly==7.3.0
+requests==2.34.2
+openpyxl==3.1.5
+xlrd==2.0.2

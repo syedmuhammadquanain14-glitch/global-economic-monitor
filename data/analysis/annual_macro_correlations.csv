@@ -1,0 +1,4 @@
+Indicator 1,Indicator 2,Matched Years,First Matched Year,Last Matched Year,Pearson Correlation
+GDP Growth,Inflation,26,2000,2025,-0.47968216
+GDP Growth,Unemployment,26,2000,2025,-0.25550996
+Inflation,Unemployment,26,2000,2025,0.23946487
