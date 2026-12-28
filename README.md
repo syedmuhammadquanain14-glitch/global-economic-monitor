@@ -220,3 +220,41 @@ These results do not constitute independent certification of source
 data accuracy.
 
 Public data-sharing permissions remain under review.
+
+## Dashboard Preview
+
+### Pakistan Economic Overview
+
+![Economic Overview](screenshots/01_overview.png)
+
+### Pakistan Indicator Explorer
+
+![Pakistan Indicators](screenshots/02_pakistan_indicators.png)
+
+### External Sector Analysis
+
+![External Sector](screenshots/03_external_sector.png)
+
+### International Economic Comparison
+
+![International Comparison](screenshots/04_international_comparison.png)
+
+### Economic Research and Analysis
+
+![Economic Research](screenshots/05_economic_research.png)
+
+### Macroeconomic Correlation Analysis
+
+![Correlation Analysis](screenshots/06_correlation_analysis.png)
+
+### Data, Sources and Methodology
+
+![Data and Methodology](screenshots/07_data_methodology.png)
+
+### Mobile Responsiveness
+
+![Mobile Dashboard](screenshots/08_mobile_view.png)
+
+## Quality Assurance Documentation
+
+[View the complete Quality Assurance Report](QA_REPORT.md)
