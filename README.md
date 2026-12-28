@@ -3,7 +3,7 @@
 **An interactive macroeconomic monitoring and exploratory research dashboard for Pakistan and selected international economies.**
 
 **Project owner:** Syed Muhammad Quanain | Economics graduate  
-**Release snapshot:** December 2026 | Version 3 | Cloud deployment and quality assurance completed; public release pending
+**Release snapshot:** December 2026 | Version 3 | Cloud deployment, quality assurance and public launch completed
 
 ## Project overview
 
@@ -189,7 +189,9 @@ This diagram shows the core dashboard and reproducibility files, not every devel
 
 ## Deployment and future development
 
-The intended public entrypoint is `app_v3.py`. Public deployment is pending repository preparation, source-term review and browser quality checks. For Streamlit Community Cloud, keep the dependency file and theme configuration at the appropriate repository paths, and select a compatible Python version.
+The dashboard is publicly deployed on Streamlit Community Cloud using app_v3.py as its entrypoint.
+
+Live application: https://global-economic-monitor.streamlit.app/
 
 Potential future enhancements include scheduled data updates with retrieval timestamps, additional real and purchasing-power indicators, time-series robustness checks and formal econometric analysis. These are not claimed as implemented.
 
@@ -205,7 +207,7 @@ deployed to Streamlit Community Cloud in December 2026.
 
 **Application URL:** https://global-economic-monitor.streamlit.app/
 
-**Access status:** Private deployment; public release pending.
+**Access status:** Public dashboard and GitHub repository.
 
 ### Quality assurance results
 
